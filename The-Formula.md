@@ -49,4 +49,4 @@ If nothing in the recipe provides a hue, the base value starts at 99, which is w
 The resulting number is your Value.
 
 ### Step 6
-Arrange what the numbers you came out to on the HSV model. Step 3 produced your Hue (H), Step 4 produced your Saturation (S), and Step 5 produced your Value (V). You can then plug that in to a color picker of choice (you can google Color Picker and use Google's native tool!) to get the resulting hex code.
+Arrange the numbers you came out to on the HSV model. Step 3 produced your Hue (H), Step 4 produced your Saturation (S), and Step 5 produced your Value (V). You can then plug that in to a color picker of choice (you can google Color Picker and use Google's native tool!) to get the resulting hex code.

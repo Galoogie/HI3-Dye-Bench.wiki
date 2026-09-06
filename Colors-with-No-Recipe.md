@@ -16,6 +16,6 @@ It doesn't exist _today_, but perhaps in beta, when the dye was allegedly origin
 
 However, the closest recipe, `#fbe9e6`, is named Hint of Pink Tutu, and is well within the margin to share a name with `#fce9e6`. So if Barbie Claws does, or did, exist, what happened?
 
-It's simple, really. The developers have changed dye names before, such as Pale Ale being renamed to Kihada Yellow. A color that existed in beta and was later closed off, by retuning an ingredient's values, by patching out the name, or both, if fully consistent with everything we know of both how dyes work and how names can be changed by the developers.
+It's simple, really. The developers have changed dye names before, such as Pale Ale being renamed to Kihada Yellow. A color that existed in beta and was later closed off, by retuning an ingredient's values, by patching out the name, or both, is fully consistent with everything we know of both how dyes work and how names can be changed by the developers.
 
 Barbie Claws cannot be made now, but it would have taken very little for it to have been makeable before. My theory? Barbie Claws existed, but has since been refactored and falls close enough to Pink Tutu to have the 'Hint of' prepended to it's name.

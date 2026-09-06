@@ -1,6 +1,6 @@
 Unlike how most people categorize their colors and recipes, this formula relies on the HSV color model; Hue, Saturation, Value. Sometimes also called HSB; Hue, Saturation, Brightness. Brightness and Value can be used interchangeably.
 
-For each ingredient **i** has hue **Hᵢ**, saturation per unit **sᵢ**, darkening per unit **dᵢ**
+For each ingredient, **i**, has hue **Hᵢ**, saturation per unit **sᵢ**, darkening per unit **dᵢ**
 **nᵢ** is how many of that ingredient you put in.
 Three fixed numbers per ingredient and nothing else. Ingredient constants are listed on the Constants page.
 

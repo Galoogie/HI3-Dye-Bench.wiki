@@ -2,7 +2,7 @@ Some hex codes have no recipe. Even if two ingredients sit close to each other o
 
 But even inside the reachable region the achievable colors form a lattice, not a continuum, because ingredient hues are fixed whole degrees and counts are whole numbers. Individual hexes can fall between the cracks.
 
-# The Great Goose Hunt
+# The Great Goose Chase
 
 One such hex is `#fce9e6`. Under the ingredient constants as they stand, no recipe produces it. But what is `#fce9e6`? Barbie Claws.
 
